@@ -1,0 +1,67 @@
+# 基础风格 - 嵌入式常用K&R变体
+BasedOnStyle: LLVM
+Language: Cpp
+
+# 缩进设置(适合单片机小屏幕调试)
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# 指针风格(嵌入式常用左靠齐)
+PointerAlignment: Left
+
+# 大括号风格(节省垂直空间)
+BreakBeforeBraces: Custom  # 启用自定义大括号换行规则
+
+# 细粒度控制换行
+BraceWrapping:
+  AfterClass: true     # 类/结构体定义后换行
+  AfterControlStatement: true  # 控制语句（if/for）多行时换行
+  AfterFunction: true  # 函数后换行
+  AfterNamespace: true # namespace 定义后换行
+  AfterStruct: true    # struct 定义后换行
+  AfterUnion: true    # union 定义时不换行
+  BeforeCatch: false   # catch 前不换行
+  BeforeElse: true    # else 前不换行
+  IndentBraces: false  # 大括号要不要缩进
+  SplitEmptyFunction: false  # 空函数是否换行
+  SplitEmptyRecord: true    # 空类/结构体是否换行
+  AfterCaseLabel: true   # 新增此配置项
+  AfterEnum: true      # 新增枚举类型大括号换行设置
+
+
+# 代码行长度(考虑小屏幕)
+ColumnLimit: 200
+
+# 宏定义特殊处理(保留原有格式)
+AlignConsecutiveMacros: true
+
+# 函数换行规则(嵌入式多短函数)
+AllowShortFunctionsOnASingleLine: InlineOnly
+AllowShortIfStatementsOnASingleLine: true
+AllowShortLoopsOnASingleLine: true
+
+# 对齐设置
+AlignConsecutiveAssignments: true
+AlignConsecutiveDeclarations: true
+AlignOperands: true
+#AlignEscapedNewlinesLeft: true
+AlignTrailingComments: true
+# 左对齐逃脱换行(使用反斜杠换行)的反斜杠
+AlignEscapedNewlinesLeft: true
+
+# 空格设置(节省空间)
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+
+# 包含文件保留原顺序(防止头文件依赖问题)
+SortIncludes: false
+
+
+SpaceBeforeAssignmentOperators: true  # 赋值操作符前插入空格
+
+# 控制每行最大空行数（避免空行过多）
+MaxEmptyLinesToKeep: 2
+
+# 注释前保留一个空格
+SpacesBeforeTrailingComments: 8
