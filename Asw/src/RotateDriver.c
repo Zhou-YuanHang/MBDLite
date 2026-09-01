@@ -14,6 +14,7 @@ extern float Pwm_Period;        // 中断周期
 
 void RotateResolution_Init(void)
 {
+    // 这里定死为12位
     if (ROTATE_12Bit == Param_Cfg_Data.str.rotateresolution)
     {
         rotate_gvar.rotate_resolution.Rotate_Bits = 12;
@@ -34,8 +35,8 @@ void RotateResolution_Init(void)
 //---------------------------旋变读取角度值处理
 static inline int16 PosLimit(int16 pos)
 {
+    // 这里就是很正常的防止角度超限
     int16 tmpPos = 0;
-
 
     if (pos > rotate_gvar.rotate_resolution.Rotate_Max_Pos)
     {
@@ -43,15 +44,12 @@ static inline int16 PosLimit(int16 pos)
     }
     else
     {
-
         if (pos < 0)
         {
-
             tmpPos = pos + rotate_gvar.rotate_resolution.Rotate_Max_Pos;
         }
         else
         {
-
             tmpPos = pos;
         }
     }
@@ -60,9 +58,9 @@ static inline int16 PosLimit(int16 pos)
 
 
 // 方向矫正
-
 int16 PosDirDispose(Uint16 dir, int16 pos)
 {
+    // 根据电机的正反装来控制角度增长方向
     int16 tmpPos = 0;
 
     if (dir)
@@ -84,7 +82,6 @@ static inline void GetRotatePosDelt(rotate_s* rotate)
 
     if (rotate->PosDelt > rotate->rotate_resolution.Rotate_Max_Border)
     {
-
         rotate->PosDelt = rotate->PosDelt - rotate->rotate_resolution.Rotate_Max_Pos;
     }
 

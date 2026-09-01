@@ -7,9 +7,9 @@
  *
  * Code generated for Simulink model 'MCU_Input'.
  *
- * Model version                  : 1.111
+ * Model version                  : 1.117
  * Simulink Coder version         : 9.8 (R2022b) 13-May-2022
- * C/C++ source code generated on : Thu Aug 27 15:53:40 2026
+ * C/C++ source code generated on : Tue Sep  1 10:08:14 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: Intel->x86-64 (Windows64)
@@ -47,17 +47,17 @@ int32_T Rotate_PosNew;                 /* '<Root>/Rotate_PosNew' */
 int32_T Rotate_PosStart;               /* '<Root>/Rotate_PosStart' */
 uint8_T Rotate_Status;                 /* '<Root>/Rotate_Status' */
 real32_T SelfCheck_IaOffset;           /* '<Root>/SelfCheck_IaOffset' */
-uint8_T SelfCheck_IaPhaseCurrOffsetFault;
-                                 /* '<Root>/SelfCheck_IaPhaseCurrOffsetFault' */
+uint8_T SelfCheck_IaPhaseCurrOffsetFaultFlag;
+                             /* '<Root>/SelfCheck_IaPhaseCurrOffsetFaultFlag' */
 real32_T SelfCheck_IbOffset;           /* '<Root>/SelfCheck_IbOffset' */
-uint8_T SelfCheck_IbPhaseCurrOffsetFault;
-                                 /* '<Root>/SelfCheck_IbPhaseCurrOffsetFault' */
+uint8_T SelfCheck_IbPhaseCurrOffsetFaultFlag;
+                             /* '<Root>/SelfCheck_IbPhaseCurrOffsetFaultFlag' */
 real32_T SelfCheck_IcOffset;           /* '<Root>/SelfCheck_IcOffset' */
-uint8_T SelfCheck_IcPhaseCurrOffsetFault;
-                                 /* '<Root>/SelfCheck_IcPhaseCurrOffsetFault' */
-uint8_T SelfCheck_OffsetCalOverFlg;    /* '<Root>/SelfCheck_OffsetCalOverFlg' */
-uint8_T SelfCheck_PhaseCurrOffsetFault;
-                                   /* '<Root>/SelfCheck_PhaseCurrOffsetFault' */
+uint8_T SelfCheck_IcPhaseCurrOffsetFaultFlag;
+                             /* '<Root>/SelfCheck_IcPhaseCurrOffsetFaultFlag' */
+uint8_T SelfCheck_OffsetCalOverFlag;  /* '<Root>/SelfCheck_OffsetCalOverFlag' */
+uint8_T SelfCheck_PhaseCurrOffsetFaultFlag;
+                               /* '<Root>/SelfCheck_PhaseCurrOffsetFaultFlag' */
 
 /*
  * File trailer for generated code.
